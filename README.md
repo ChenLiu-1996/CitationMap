@@ -6,10 +6,15 @@
 <strong>CitationMap: A Python Tool to Identify and Visualize Your Google Scholar Citations Around the World</strong> [<a href="https://openreview.net/pdf?id=BqJgCgl1IA">PDF</a>]
 </p>
 
+<div align="center">
+    
+[![macOS App](https://img.shields.io/badge/macOS-App-black?logo=apple&logoColor=white)](https://github.com/ChenLiu-1996/CitationMap/releases/download/App-Desktop-MacOS/CitationMap-macOS-arm64.zip) 
+</div>
+
 <p align="center">English | <a href="README.zh.md">中文</a></p>
 
 <div align="center">
-
+    
 [![OpenReview](https://img.shields.io/badge/OpenReview-firebrick)](https://openreview.net/pdf?id=BqJgCgl1IA)
 [![TechRxiv](https://img.shields.io/badge/TechRxiv-darkviolet)](https://www.techrxiv.org/users/809001/articles/1213717-citationmap-a-python-tool-to-identify-and-visualize-your-google-scholar-citations-around-the-world)
 [![Twitter](https://img.shields.io/twitter/follow/ChenLiu-1996.svg?style=social)](https://twitter.com/ChenLiu_1996)
